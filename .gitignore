@@ -1,0 +1,36 @@
+# H²CE .gitignore
+
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo lock (keep for binary projects)
+Cargo.lock
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# H²CE-specific
+/indices/          # Tantivy index data
+/models/           # Downloaded ML models
+*.index
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Index directories
+.h2ce_index/
+.test_index/

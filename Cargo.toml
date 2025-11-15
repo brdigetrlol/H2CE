@@ -1,0 +1,62 @@
+[package]
+name = "h2ce"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Core search engine
+tantivy = "0.22"
+# lindera-tantivy = "1.1"  # Japanese tokenizer - optional, add later if needed
+
+# Async runtime
+tokio = { version = "1.40", features = ["full"] }
+async-trait = "0.1"
+
+# Concurrency
+dashmap = "6.1"
+rayon = "1.10"
+parking_lot = "0.12"
+
+# Graph processing
+petgraph = "0.6"
+
+# Embeddings - will add in Week 2 (Day 6-7)
+# candle-core = "0.9"
+# candle-nn = "0.9"
+# candle-transformers = "0.9"
+
+# Math and arrays
+nalgebra = "0.33"
+ndarray = "0.16"
+
+# Text processing
+unicode-segmentation = "1.12"
+rust-stemmers = "1.2"
+
+# Hashing and compression
+twox-hash = "2.0"
+flate2 = "1.0"
+simhash = "0.2"
+
+# MCP protocol
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Utilities
+anyhow = "1.0"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+[dev-dependencies]
+criterion = "0.5"
+tempfile = "3.8"
+
+[[bin]]
+name = "h2ce-server"
+path = "src/main.rs"
+
+# Benchmarks to be added later
+# [[bench]]
+# name = "query_bench"
+# harness = false

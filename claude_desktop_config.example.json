@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "h2ce": {
+      "command": "cargo",
+      "args": ["run", "--release", "--bin", "h2ce-server"],
+      "cwd": "/absolute/path/to/H2CE",
+      "env": {
+        "H2CE_INDEX_PATH": ".h2ce_index",
+        "H2CE_CORPUS_PATH": ".claude",
+        "H2CE_SKIP_INDEX": "false"
+      }
+    }
+  }
+}
